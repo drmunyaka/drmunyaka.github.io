@@ -171,6 +171,42 @@
       border-top: none; border-radius: 0 0 6px 6px;
       background: var(--white);
     }
+    .term-block {
+      margin-bottom: 32px;
+    }
+    .term-label {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px; font-weight: 800;
+      color: var(--black);
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--green);
+      display: inline-block;
+    }
+    .course-archive-list {
+      list-style: none;
+      display: flex; flex-direction: column; gap: 6px;
+      margin-top: 10px;
+    }
+    .course-archive-list li {
+      font-size: 14px; color: var(--muted);
+      padding: 8px 14px;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      display: flex; align-items: center; gap: 8px;
+    }
+    .course-archive-list li::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: var(--green);
+      border-radius: 50%; flex-shrink: 0;
+    }
+    .course-archive-list li a {
+      color: var(--green-dark); text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .course-archive-list li a:hover { color: var(--green-mid); }
   </style>
 </head>
 <body>
@@ -224,6 +260,53 @@
         <div class="course-meta">Winter 2027</div>
       </div>
       <span class="badge">Undergraduate</span>
+    </div>
+  </div>
+
+  <!-- ██████████████████  FALL 2026  ██████████████████ -->
+  <h2 class="term-heading past">Fall 2026</h2>
+
+  <div class="course-card">
+    <div class="course-header" style="border-bottom:none;">
+      <div>
+        <div class="course-code">CSE 88</div>
+        <div class="course-title">Learning Sustainable Well-Being</div>
+        <div class="course-meta">Fall 2026</div>
+      </div>
+      <span class="badge">Undergraduate</span>
+    </div>
+  </div>
+
+  <div class="course-card">
+    <div class="course-header" style="border-bottom:none;">
+      <div>
+        <div class="course-code">CSE 194</div>
+        <div class="course-title">Race, Gender &amp; Computing</div>
+        <div class="course-meta">Fall 2026</div>
+      </div>
+      <span class="badge">Undergraduate</span>
+    </div>
+  </div>
+
+  <div class="course-card">
+    <div class="course-header" style="border-bottom:none;">
+      <div>
+        <div class="course-code">CSE 216</div>
+        <div class="course-title">Interaction Design</div>
+        <div class="course-meta">Fall 2026</div>
+      </div>
+      <span class="badge">Graduate</span>
+    </div>
+  </div>
+
+  <div class="course-card">
+    <div class="course-header" style="border-bottom:none;">
+      <div>
+        <div class="course-code">CSE 291A</div>
+        <div class="course-title">Topics in AI</div>
+        <div class="course-meta">Fall 2026</div>
+      </div>
+      <span class="badge">Graduate</span>
     </div>
   </div>
 
@@ -378,7 +461,7 @@
   <!-- ══════════════════════════════════════════════════════
        CSE 290/191 — AI News Roundup
        ══════════════════════════════════════════════════════ -->
-  <div class="course-card" style="margin-bottom:72px;">
+  <div class="course-card">
     <div class="course-header">
       <div>
         <div class="course-code">CSE 191/290</div>
@@ -437,6 +520,87 @@
       </details>
 
     </div>
+  </div>
+
+  <h2 class="term-heading past">Past Courses</h2>
+
+  <!-- Fall 2025 -->
+  <div class="term-block">
+    <div class="term-label">Fall 2025</div>
+    <ul class="course-archive-list">
+      <li>CSE 194/291 — Race, Gender &amp; Computing / AI &amp; Society</li>
+      <li>CSE 216 — Interaction Design</li>
+    </ul>
+  </div>
+
+  <!-- Winter 2025 -->
+  <div class="term-block">
+    <div class="term-label">Winter 2025</div>
+    <ul class="course-archive-list">
+      <li>CSE 227 — Graduate Computer Security</li>
+      <li>CSE 191/290 — AI News Roundup</li>
+    </ul>
+  </div>
+
+  <!-- Fall 2024 -->
+  <div class="term-block">
+    <div class="term-label">Fall 2024</div>
+    <ul class="course-archive-list">
+      <li>CSE 194 — Race, Gender &amp; Computing</li>
+      <li>CSE 216 — Interaction Design</li>
+    </ul>
+  </div>
+
+  <!-- Winter 2024 -->
+  <div class="term-block">
+    <div class="term-label">Winter 2024</div>
+    <ul class="course-archive-list">
+      <li>CSE 127 — Intro to Computer Security</li>
+      <li>CSE 291 — Usable Security &amp; Privacy</li>
+    </ul>
+  </div>
+
+  <!-- Fall 2023 -->
+  <div class="term-block">
+    <div class="term-label">Fall 2023</div>
+    <ul class="course-archive-list">
+      <li><a href="https://sites.google.com/ucsd.edu/cse194-f23/home" target="_blank" rel="noopener">CSE 194 — Race, Gender &amp; Computing</a></li>
+      <li>CSE 229 — Security Seminar</li>
+    </ul>
+  </div>
+
+  <!-- Winter 2023 -->
+  <div class="term-block">
+    <div class="term-label">Winter 2023</div>
+    <ul class="course-archive-list">
+      <li><a href="https://canvas.ucsd.edu/courses/42485" target="_blank" rel="noopener">CSE 229c — Security Seminar</a></li>
+    </ul>
+  </div>
+
+  <!-- Fall 2022 -->
+  <div class="term-block">
+    <div class="term-label">Fall 2022</div>
+    <ul class="course-archive-list">
+      <li>CSE 194 — Race, Gender &amp; Computing</li>
+      <li>CSE 291-6 — Usable Security &amp; Privacy</li>
+    </ul>
+  </div>
+
+  <!-- Winter 2022 -->
+  <div class="term-block">
+    <div class="term-label">Winter 2022</div>
+    <ul class="course-archive-list">
+      <li>CSE 194 — Race, Gender &amp; Computing</li>
+    </ul>
+  </div>
+
+  <!-- Fall 2021 -->
+  <div class="term-block" style="margin-bottom:72px;">
+    <div class="term-label">Fall 2021</div>
+    <ul class="course-archive-list">
+      <li>CSE 292 — Faculty Research Seminar</li>
+      <li>CSE 291-6 — Usable Security &amp; Privacy</li>
+    </ul>
   </div>
 
 </div>
